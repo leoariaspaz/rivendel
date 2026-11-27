@@ -10,6 +10,7 @@ export class CreatePatrocinanteDto {
   nombre!: string;
 
   @IsNotEmpty({ message: 'Debe ingresar un número de matrícula.' })
+  @Type(() => Number)
   @IsInt({ message: 'El número de matrícula es incorrecto.' })
   @IsPositive({ message: 'El número de matrícula debe ser positivo.' })
   nroMatricula!: number;
